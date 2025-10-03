@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ Index }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='../static/style.css') }}">
+</head>
+<body>
+    <h1>Welcome to {{ title if title else "Flask App" }}</h1>
+    <p>{{ message if message else "This is the index page." }}</p>
+</body>
+</html>
